@@ -1,0 +1,12 @@
+{
+  "checkpoint": "runs/exp1/ckpt_epoch_100.pt",
+  "system": "two_gaussians",
+  "n_eval": 50000,
+  "metrics": {
+    "kl": 0.37462871707998685,
+    "js": 0.1017323211337739,
+    "wasserstein": 0.29472564883109054,
+    "histogram_overlap": 0.6262800619241543,
+    "mmd": 2.0
+  }
+}

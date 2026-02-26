@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Optional: раскомментируй, если не хочешь пушить чекпоинты и логи
+# runs/
+# *.pt

@@ -1,0 +1,42 @@
+seed: 42
+device: cuda
+
+# Data
+data:
+  system: particle_in_box  # particle_in_box | harmonic_oscillator | two_gaussians | superposition | materials_project
+  n_samples: 100000
+  x_min: -3.0
+  x_max: 3.0
+  # system-specific
+  box_L: 1.0
+  ho_omega: 1.0
+  ho_n: 0
+  gaussian_mu1: -1.0
+  gaussian_mu2: 1.0
+  gaussian_sigma: 0.5
+  # Materials Project (нужен MP_API_KEY в окружении или mp_api_key в конфиге)
+  mp_limit: 50000
+  mp_properties: [formation_energy_per_atom, energy_above_hull, volume, band_gap, density]
+  mp_cache: data/generated/mp_cache.npy
+
+# Model
+model:
+  type: realnvp  # realnvp | maf | nsf
+  input_dim: 1
+  hidden_dim: 64
+  num_blocks: 4
+  num_layers: 2
+
+# Training
+training:
+  batch_size: 1024
+  epochs: 100
+  lr: 1e-3
+  log_interval: 100
+  checkpoint_interval: 10
+  save_dir: runs
+
+# Evaluation
+eval:
+  n_bins: 100
+  n_samples_eval: 50000

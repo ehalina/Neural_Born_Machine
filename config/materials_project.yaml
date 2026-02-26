@@ -1,0 +1,25 @@
+# Обучение на данных Materials Project (распределение свойств материалов)
+seed: 42
+device: cuda
+
+data:
+  system: materials_project
+  mp_limit: 50000
+  mp_properties: [formation_energy_per_atom, energy_above_hull, volume, band_gap, density]
+  mp_cache: data/generated/mp_cache.npy
+  # mp_api_key: "YOUR_KEY"  # или export MP_API_KEY=...
+
+model:
+  type: realnvp
+  input_dim: 5   # число свойств в mp_properties
+  hidden_dim: 128
+  num_blocks: 6
+  num_layers: 2
+
+training:
+  batch_size: 512
+  epochs: 150
+  lr: 1e-3
+  log_interval: 50
+  checkpoint_interval: 25
+  save_dir: runs
