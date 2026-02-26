@@ -1,7 +1,5 @@
 # Neural Born Machine
 
-**Репозиторий:** [github.com/ehalina/Neural_Born_Machine](https://github.com/ehalina/Neural_Born_Machine)
-
 Это **не языковая модель** (не как GPT): она работает с **числами и векторами**, а не с текстом. Модель учится на примерах чисел (или векторов) и потом умеет: **генерировать новые похожие примеры** и **говорить, насколько «типична» любая точка**. Всё пошагово ниже — от установки до игры с моделью в чате.
 
 ---
@@ -120,26 +118,6 @@ runs/          — папки с чекпоинтами по имени эксп
 ## Конфиг
 
 Параметры по умолчанию — в `config/default.yaml`. Через аргументы можно переопределять: `--system`, `--model`, `--n_samples`, `--run_name`, `--seed`. Для Materials Project используется `config/materials_project.yaml` и переменная окружения `MP_API_KEY`.
-
----
-
-## Репозиторий и GitHub
-
-Код проекта: **[https://github.com/ehalina/Neural_Born_Machine](https://github.com/ehalina/Neural_Born_Machine)**.
-
-Чтобы отправить эту папку в этот репозиторий (он сейчас пустой), выполни в терминале из папки проекта:
-
-```bash
-cd "/Users/gala/Documents/Neural Born Machine"
-git init
-git remote add origin https://github.com/ehalina/Neural_Born_Machine.git
-git add .
-git commit -m "Neural Born Machine: generative model of Born distribution"
-git branch -M main
-git push -u origin main
-```
-
-(Потребуется авторизация в GitHub — токен или SSH.)
 
 ---
 
